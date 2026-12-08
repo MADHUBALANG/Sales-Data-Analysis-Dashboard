@@ -36,3 +36,6 @@ This project analyzes a sample sales dataset using Google Sheets to identify sal
 
 ## Conclusion
 This beginner-level project demonstrates practical data analysis and dashboard creation skills using a sample sales dataset.
+## Dashboard Preview
+
+![Sales Data Analysis Dashboard](dashboard.png)
